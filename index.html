@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DiskInfo Pro لفحص الأقراص</title>
+<meta name="description" content="برنامج لويندوز بالعربية يعرض صحة أقراص التخزين وحرارتها وسرعتها، دون تثبيت. من شبكة الفجر لتقنية المعلومات.">
+<meta property="og:image" content="https://wwee1010.github.io/diskinfo-pro/img/dark.webp">
+<meta property="og:title" content="DiskInfo Pro لفحص الأقراص">
+<meta property="og:description" content="اعرف حالة قرصك قبل أن تخسر ملفاتك. برنامج لويندوز بالعربية، دون تثبيت.">
+<link rel="icon" href="favicon.ico">
+<link rel="preload" href="fonts/Plex-Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section class="field open" id="top">
+  <header><a href="#top"><bdi>DiskInfo Pro</bdi></a><a href="#try">تجربة</a><a href="#ask">أسئلة</a><a href="#get">التحميل</a></header>
+  <div class="words">
+    <h1>اعرف حالة قرصك قبل أن تخسر ملفاتك</h1>
+    <p>يقرأ <bdi>DiskInfo Pro</bdi> ما يسجّله القرص عن نفسه، ويلخّصه لك في كلمة واحدة.</p>
+    <a class="take" href="https://github.com/wwee1010/diskinfo-pro/releases/download/v1.0.0/DiskInfoPro-1.0.0.exe">حمّله لويندوز</a>
+    <small>ملف واحد دون تثبيت، بحجم 78 ميجابايت</small>
+  </div>
+  <svg class="drive" viewBox="-40 0 1040 1300" aria-hidden="true">
+    <defs>
+      <linearGradient id="case" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f6f9"/><stop offset="1" stop-color="#b9c1cf"/></linearGradient>
+      <linearGradient id="disc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef1f5"/><stop offset=".5" stop-color="#c3cad6"/><stop offset="1" stop-color="#a4aec0"/></linearGradient>
+      <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fbfcfd"/><stop offset="1" stop-color="#b4bdcc"/></linearGradient>
+    </defs>
+    <rect x="-16" y="26" width="1014" height="1300" rx="38" fill="#14213d" opacity=".22"/>
+    <rect x="-40" width="1020" height="1300" rx="38" fill="url(#case)"/>
+    <path fill="#22355b" d="M430 42a428 428 0 0 1 380 231q24 44 74 64 66 26 66 96v760q0 34-34 34H330q-40 0-40-40V880A428 428 0 0 1 430 42z"/>
+    <circle cx="444" cy="486" r="410" fill="#0f1a33" opacity=".5"/>
+    <circle cx="430" cy="470" r="406" fill="url(#disc)"/>
+    <path d="M430 470 250 106A406 406 0 0 1 402 65zM430 470 610 834a406 406 0 0 1-152 41z" fill="#fff" opacity=".6"/>
+    <circle class="track" cx="430" cy="470" r="364"/><circle class="track" cx="430" cy="470" r="294"/><circle class="track" cx="430" cy="470" r="224"/><circle class="track" cx="430" cy="470" r="154"/>
+    <circle cx="430" cy="470" r="112" fill="url(#steel)"/><circle cx="430" cy="470" r="98" fill="#14213d"/>
+    <text id="hub" x="430" y="486" text-anchor="middle" font-family="Plex, Tahoma" font-size="48" font-weight="700" fill="#fff">تحذير</text>
+    <path d="M690 1230V960q0-96 96-150l150-60v480z" fill="#14213d"/><path d="M716 1216V980q0-70 80-112l114-40v388z" fill="#8f9ab0"/>
+    <g class="arm"><g transform="translate(848 880)"><path d="M0 14 540 22 536-4 90-52z" fill="#0f1a33" opacity=".35" transform="translate(6 18)"/><path d="M-66 44Q-84 0-66-44L-20-70 70-64 500-15 540-13V13L500 15 70 64-20 70z" fill="url(#steel)" stroke="#7d899f" stroke-width="3"/><path d="M110-34 380-11V11L110 34z" fill="#22355b"/><rect x="506" y="-24" width="52" height="48" rx="6" fill="#14213d"/><circle r="58" fill="#8f9ab0"/><circle r="42" fill="#eef1f5"/><circle r="15" fill="#14213d"/></g></g>
+    <g transform="translate(4 52)"><circle r="21" fill="#9aa5b9"/><circle r="15" fill="#dfe4ec"/><path d="M-9 0H9M0-9V9" stroke="#5d6a83" stroke-width="5"/></g><g transform="translate(952 52)"><circle r="21" fill="#9aa5b9"/><circle r="15" fill="#dfe4ec"/><path d="M-9 0H9M0-9V9" stroke="#5d6a83" stroke-width="5"/></g><g transform="translate(4 900)"><circle r="21" fill="#9aa5b9"/><circle r="15" fill="#dfe4ec"/><path d="M-9 0H9M0-9V9" stroke="#5d6a83" stroke-width="5"/></g><g transform="translate(952 560)"><circle r="21" fill="#9aa5b9"/><circle r="15" fill="#dfe4ec"/><path d="M-9 0H9M0-9V9" stroke="#5d6a83" stroke-width="5"/></g>
+  </svg>
+  <ul class="states" aria-label="حالات القرص الأربع"><li><button style="--c:var(--g0)" aria-pressed="false"><b>ممتازة</b><span>لا مشكلة، وبقي 90% من عمره أو أكثر.</span></button></li><li><button style="--c:var(--g1)" aria-pressed="false"><b>جيدة</b><span>لا مشكلة، وبقي أقل من 90%، أو لا يعلن القرص نسبة.</span></button></li><li><button style="--c:var(--g2)" aria-pressed="true"><b>تحذير</b><span>بقي 10% أو أقل، أو ظهرت أخطاء أو قطاعات تالفة.</span></button></li><li><button style="--c:var(--g3)" aria-pressed="false"><b>حرجة</b><span>القرص نفسه يعلن خللاً. انسخ ملفاتك الآن.</span></button></li></ul>
+</section>
+
+<section class="band try" id="try">
+  <div class="in">
+    <h2>جرّب البرنامج هنا</h2>
+    <p class="lead">اضغط أي قرص أو أي بند. الأقراص والأرقام في هذا النموذج مثال، ولا يقرأ شيئاً من جهازك.</p>
+    <div class="win" id="win" role="group" aria-label="نموذج حي من البرنامج"></div>
+    <noscript><img src="img/dark.webp" alt="نافذة البرنامج"></noscript>
+  </div>
+</section>
+
+<section class="band tried" id="tried">
+  <div class="in">
+    <h2>ما الذي جرّبناه فعلاً؟</h2>
+    <p class="lead">قرصان حقيقيان على ويندوز 11، قارنّا قراءة البرنامج لهما بأدوات معروفة في 28 ديسمبر <bdi>2026</bdi>.</p>
+    <div class="real">
+      <article><img src="img/drive-0.webp" alt="" width="602" height="525"><div><h3>NVMe داخلي</h3><strong><bdi>17</bdi> من <bdi>17</bdi></strong><div class="cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>كل حقول SMART طابقت ما قرأه <bdi>CrystalDiskInfo 9.9.6</bdi>.</p></div></article>
+      <article><img src="img/drive-3.webp" alt="" width="429" height="549"><div><h3>SSD خارجي عبر USB</h3><strong>خلل حقيقي</strong><div class="cells bad" aria-hidden="true"><i></i></div><p>القرص يعلن تراجع موثوقيته، وعليه <bdi>99</bdi> خطأ في البيانات. عرضه البرنامج «حرجة»، وأكدته أداة <bdi>smartctl 7.5</bdi>.</p></div></article>
+    </div>
+    <div class="yet"><div><h3>لم نجرّبه بعد على جهاز حقيقي</h3><p>أقراص HDD وSATA SSD وذواكر USB، وويندوز 10. يدعمها البرنامج، لكننا اختبرنا قواعد الأقراص ببيانات مصنوعة فقط. وما لا يعلنه القرص يظهر «غير متاح»، لا صفراً.</p></div><div><img src="img/drive-1.webp" alt="" width="456" height="592"><img src="img/drive-2.webp" alt="" width="442" height="513"><img src="img/drive-4.webp" alt="" width="493" height="395"></div></div>
+  </div>
+</section>
+
+<section class="band look" id="look">
+  <div class="in">
+    <h2>ولمن يريد التفاصيل، وضع متقدم</h2>
+    <div class="names"><button data-src="smart" data-about="لكل خاصية اسمها بالعربية والإنجليزية وقيمتها الخام، مع بحث ونسخ." aria-pressed="true">قيم SMART</button><button data-src="speed" data-about="قراءة وكتابة، متتابعة وعشوائية، مع IOPS وزمن الاستجابة." aria-pressed="false">قياس السرعة</button><button data-src="history" data-about="يقارن آخر قياسين للسرعة، ويحفظ كل تغيّر في صحة القرص." aria-pressed="false">السجل</button><button data-src="info" data-about="النوع والسعة والاتصال، ومصدر كل معلومة. ويُحفظ التقرير PDF أو CSV." aria-pressed="false">معلومات القرص</button><button data-src="dark" data-about="تختاره من الإعدادات." aria-pressed="false">المظهر الداكن</button><button data-src="english" data-about="العربية هي الأساس، والإنجليزية بضغطة." aria-pressed="false">الواجهة الإنجليزية</button></div>
+    <figure><img id="shot" src="img/smart.webp" width="1400" height="979" alt="صورة البرنامج: قيم SMART"><figcaption><span id="about">لكل خاصية اسمها بالعربية والإنجليزية وقيمتها الخام، مع بحث ونسخ.</span> الصور من البرنامج نفسه بأقراص مثال.</figcaption></figure>
+  </div>
+</section>
+
+<section class="band ask" id="ask">
+  <div class="in"><h2>أسئلة قبل أن تستخدمه</h2><dl><div><dt>هل يغني عن النسخ الاحتياطي؟</dt><dd>لا. قد يتعطل قرص حالته «ممتازة» فجأة. احتفظ دائماً بنسخة ثانية من ملفاتك المهمة.</dd></div><div><dt>حالة قرصي «حرجة»، ماذا أفعل؟</dt><dd>انسخ ملفاتك المهمة إلى قرص آخر الآن، قبل أي فحص أو قياس. بعدها استبدل القرص، أو راجع الشركة إن كان في الضمان.</dd></div><div><dt>لماذا يطلب «اسمح بالقراءة»؟</dt><dd>لا يسمح ويندوز بقراءة صحة أقراص SATA وUSB إلا بصلاحية المسؤول. أقراص NVMe الداخلية تُقرأ دون إذن.</dd></div><div><dt>لماذا حالة قرصي الخارجي «غير معروفة»؟</dt><dd>بعض العلب الخارجية لا تمرّر حالة القرص. علب NVMe ذات شرائح ASMedia مدعومة، أما Realtek وJMicron فلا.</dd></div><div><dt>هل يكتب على القرص؟</dt><dd>قياس السرعة وحده يكتب ملفاً مؤقتاً، بعد أن يعرض حجمه وتوافق، ثم يحذفه. لا تقس سرعة قرص متعب قبل نسخ ملفاته.</dd></div><div><dt>هل يرسل بيانات من جهازي؟</dt><dd>لا يتصل البرنامج بالإنترنت. السجل والإعدادات في المجلد <bdi>%LOCALAPPDATA%\DiskInfoPro</bdi>، ولحذف البرنامج احذف ملفه وهذا المجلد.</dd></div><div><dt>ظهر لي تنبيه «ناشر غير معروف»</dt><dd>البرنامج غير موقّع رقمياً. إن حمّلته من هذه الصفحة وطابقت بصمته، فاختر «مزيد من المعلومات» ثم «تشغيل على أي حال». أما إذا وصفه برنامج الحماية بأنه فيروس فلا تشغّله.</dd></div><div><dt>كيف أطابق البصمة؟</dt><dd>افتح PowerShell واكتب <bdi>Get-FileHash</bdi> ثم مسافة، واسحب الملف إلى النافذة واضغط Enter. قارن الناتج بالبصمة المكتوبة تحت زر التحميل.</dd></div></dl></div>
+</section>
+
+<section class="band field get" id="get">
+  <div class="in">
+    <h2>افحص أقراصك اليوم</h2>
+    <a class="take" href="https://github.com/wwee1010/diskinfo-pro/releases/download/v1.0.0/DiskInfoPro-1.0.0.exe">تحميل البرنامج</a>
+    <dl><div><dt>الإصدار</dt><dd><bdi>1.0.0</bdi>، بحجم 78 ميجابايت</dd></div><div><dt>النظام</dt><dd>ويندوز 10 (<bdi>1809</bdi>) وما بعده، <bdi>x64</bdi></dd></div><div><dt>بصمة الملف <bdi>SHA-256</bdi></dt><dd><code>0b09109f816d702bba8101f8b78f19c3a1a087e4af1fb95473812be372fa559a</code></dd></div></dl>
+  </div>
+</section>
+</main>
+<footer><div class="in"><img src="img/logo.png" alt="شعار شبكة الفجر لتقنية المعلومات" width="521" height="481" loading="lazy"><div><p>تصميم وبرمجة: شبكة الفجر لتقنية المعلومات</p><p>جميع الحقوق محفوظة © <bdi>2026</bdi></p></div></div></footer>
+<script src="page.js"></script>
+</body>
+</html>
