@@ -104,7 +104,7 @@ svg.i { width: 23px; height: 23px; fill: none; stroke: #fff; stroke-width: 1.7; 
 .cells i { flex: 1; height: 16px; background: #2f9e6d; }
 .cells.bad i { background: #d9503f; }
 .yet { margin-top: 20px; border: 2px dashed #8b95aa; padding: 24px 28px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 30px; align-items: center; }
-.yet div:last-child { display: flex; gap: 24px; align-items: center; }
+.yet div:last-child { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; }
 .yet img { height: 104px; width: auto; opacity: .55; filter: grayscale(1); }
 
 /* pictures */
