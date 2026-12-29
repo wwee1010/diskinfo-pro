@@ -26,7 +26,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .words { position: relative; z-index: 1; width: 47%; padding: clamp(10px, 3vh, 40px) var(--side) 40px 0; padding-inline: var(--side) 0; align-self: center; }
 .words p { font-size: 20px; margin-top: 18px; max-width: 32ch; }
 .words small { display: block; font-size: 15px; margin-top: 14px; }
-.take { display: inline-flex; align-items: center; min-height: 60px; margin-top: 28px; padding: 8px 34px; background: var(--ink); color: #fff; font-size: 19px; font-weight: 700; text-decoration: none; border-radius: 4px; }
+.take { border: 0; font-family: inherit; cursor: pointer; font-variant-numeric: tabular-nums; display: inline-flex; align-items: center; min-height: 60px; margin-top: 28px; padding: 8px 34px; background: var(--ink); color: #fff; font-size: 19px; font-weight: 700; text-decoration: none; border-radius: 4px; }
 .take:hover { background: var(--navy); }
 .drive { position: absolute; left: 3vw; top: 34px; width: min(49vw, 800px); height: auto; }
 .arm { transform-origin: 848px 880px; transition: transform .8s cubic-bezier(.3, 1.25, .5, 1); }
